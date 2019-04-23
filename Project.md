@@ -12,7 +12,8 @@ A customer view the menu and create an order, then the restaurant employee post 
 _Fig.1 Relationships between roles_
 
 ## What can each type of roles do in our website?
-Anonymous users only have access to browse the menu of the restaurant before login. 
+### Anonymous users 
+Only have access to browse the menu of the restaurant before login
 ### Registered customers: 
 
      Login/ logout
