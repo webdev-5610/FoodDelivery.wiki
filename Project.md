@@ -7,53 +7,51 @@ The restaurant take-out system can solve the problem of too many people coming t
 
 ## How it works?
 A customer view the menu and create an order, then the restaurant employee post the order to all the deliveryman. The deliveryman will decide whether or not to accept the order by checking the distance between customer and themselves. The order stays if nobody accepts it. Once an order is accepted, it will be delivered to the customer. Any user can cancel the order before it’s delivered. 
-
-Fig.1 Relationships between roles
+![](https://github.com/webdev-5610/FoodDelivery/blob/shiqi/wiki-image/Project%20Description.jpg)
+                                   Fig.1 Relationships between roles
 
 ## What can each type of roles do in our website?
-Anonymous users only have access to browse the menu of the restaurant before login. Registered customers: Login/ logout
-                             View/ edit profile
-		        Add dishes in shopping cart
-                             Check out order
-                             Check the status of current order
-                             Cancel a current order
-                             View order history
-Restaurant employee: Login/ logout
-	   	     	    View/ edit profile
-			    Edit menu
-			    Send current order to all delivermen 
-			    Cancel current order
-		   	    View order history
-Delivery: Login/ logout
-	  View / edit profile
-	  Accept order
-	  Deliver order
-             Cancel order
-	  View the details of current order
-             View order history
-Admin: Login/ logout
-	  Delete / list all the other users
+Anonymous users only have access to browse the menu of the restaurant before login. 
+### Registered customers: 
 
+     Login/ logout
+     View/ edit profile
+     Add dishes in shopping cart
+     Check out order
+     Check the status of current order
+     Cancel a current order
+     View order history
+### Restaurant employee: 
 
+     Login/ logout
+     View/ edit profile
+     Edit menu
+     Send current order to all deliveryman 
+     Cancel current order
+     View order history
+### Delivery: 
+
+     Login/ logout
+     View / edit profile
+     Accept order
+     Deliver order
+     Cancel order
+     View the details of current order
+     View order history
+### Admin: 
+
+     Login/ logout
+     Delete / list all the other users
+
+![](https://github.com/webdev-5610/FoodDelivery/blob/shiqi/wiki-image/Project%20Description%20(1).jpg)
 Fig.2 flow chart(customer)
-
-
-
-
-
-
+![](https://github.com/webdev-5610/FoodDelivery/blob/shiqi/wiki-image/Project%20Description%20(2).jpg)
 Fig.3 flow chart(restaurant employee)
-
-
+![](https://github.com/webdev-5610/FoodDelivery/blob/shiqi/wiki-image/Project%20Description%20(3).jpg)
 Fig.4 flow chart(deliveryman)
-
-
-        
-
+![](https://github.com/webdev-5610/FoodDelivery/blob/shiqi/wiki-image/Project%20Description%20(4).jpg)
 Fig.5 status of an order
-
-
-                             
+                           
 ## What API do we use?
 ### Frontend
     
