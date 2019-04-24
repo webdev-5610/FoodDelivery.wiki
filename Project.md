@@ -5,10 +5,15 @@
 Due to the limited number of guests the restaurant can accommodate， during the peak meal time, customers usually need to wait for the seats, and the restaurant could be very crowded. It not only affects the customers’ dining experience, but also unnecessarily wastes the time of the guests. Customers may not have enough time or patience to wait. It is possible that some customers are willing to  wait for a long time to be served, by then they may already be starving. All these problems may affect the restaurant's rating in the minds of customers, which in turn may cause the restaurant to lose some customers. 
 
 ## Account Role-Username/Password
+
 Admin - admin/admin
+
 Customer - alice/alice
+
 Deliver - bob/bob
+
 Employee - charlie/charlie
+
 
 ## Proposed Solution 
 The restaurant take-out system can solve the problem of too many people coming to the restaurant at the peak time, and it can allow guests to enjoy delicious food anywhere they like. It is fast and convenient.
