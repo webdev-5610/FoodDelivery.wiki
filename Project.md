@@ -8,9 +8,9 @@ Due to the limited number of guests the restaurant can accommodate， during the
 
 Admin - admin/admin
 
-Customer - alice/alice
+Customer - alice/alice, bob/bob
 
-Deliver - bob/bob
+Deliver - dan/dan
 
 Employee - charlie/charlie
 
