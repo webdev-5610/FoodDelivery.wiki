@@ -16,6 +16,7 @@ _All users including admin, restaurant employee, customers and delivers have pro
 _After login, customers could review the menu and fish an order._
 ![](https://github.com/webdev-5610/FoodDelivery/blob/master/wiki-image/customermenu.png)
 _Before login, they only have access to review the menu but not add any dish to their cart or place an order._
+![](https://github.com/webdev-5610/FoodDelivery/blob/master/wiki-image/alert%20.png)
 
 ## 6. checkout order
 _After picking their dishes, customers will checkout to finish the order._
